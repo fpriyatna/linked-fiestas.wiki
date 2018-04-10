@@ -1,0 +1,1 @@
+IRI pattern https://w3id.org/linked-fiestas/resource/{id}
